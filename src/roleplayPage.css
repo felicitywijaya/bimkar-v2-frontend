@@ -1,0 +1,202 @@
+/* Roleplay */
+
+.dashboard.roleplay-page {
+  max-width: 880px;
+}
+
+.roleplay-case-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.roleplay-select-btn {
+  margin-top: 16px;
+  width: 100%;
+}
+
+.roleplay-test-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.roleplay-timer {
+  font: 700 14px ui-monospace, SFMono-Regular, Menlo, monospace;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.roleplay-timer.low {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.roleplay-chat-window {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+}
+
+.roleplay-msg {
+  max-width: 80%;
+  padding: 9px 13px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.roleplay-msg.user {
+  align-self: flex-end;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.roleplay-msg.assistant {
+  align-self: flex-start;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.roleplay-chat-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.roleplay-chat-form input {
+  flex: 1;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+
+.roleplay-test-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.roleplay-final-prompt {
+  white-space: pre-wrap;
+  font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+/* Duplikat base table style dari KompetensiPage.css -- biar RoleplayPage.css
+   gak gantung ke file CSS lain buat tampil bener. */
+.kompetensi-subsection {
+  margin-top: 16px;
+}
+
+.kompetensi-subsection:first-child {
+  margin-top: 0;
+}
+
+.kompetensi-subsection h4 {
+  margin: 0 0 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.kompetensi-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13.5px;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.kompetensi-table-wrap {
+  overflow-x: auto;
+}
+
+.kompetensi-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.kompetensi-table th,
+.kompetensi-table td {
+  padding: 7px 9px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.kompetensi-table th {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Kolom SKALA isinya paragraf panjang (deskripsi tiap level nilai) --
+   dikasih porsi lebar terbesar, sisanya dibatasi biar gak "ngelar". */
+.rubrik-table th:nth-child(1),
+.rubrik-table td:nth-child(1) {
+  width: 16%;
+}
+
+.rubrik-table th:nth-child(2),
+.rubrik-table td:nth-child(2) {
+  width: 28%;
+}
+
+.rubrik-table th:nth-child(3),
+.rubrik-table td:nth-child(3) {
+  width: 44%;
+}
+
+.rubrik-table th:nth-child(4),
+.rubrik-table td:nth-child(4) {
+  width: 12%;
+}
+
+.roleplay-page input[type="file"] {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.roleplay-page input[type="file"]::-webkit-file-upload-button,
+.roleplay-page input[type="file"]::file-selector-button {
+  margin-right: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: 600 13px inherit;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.roleplay-page input[type="file"]::-webkit-file-upload-button:hover,
+.roleplay-page input[type="file"]::file-selector-button:hover {
+  filter: brightness(1.08);
+}

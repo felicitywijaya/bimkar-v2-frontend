@@ -1,0 +1,341 @@
+/* CV Generator */
+
+.cv-generator-page .kompetensi-form input[type="text"] {
+  padding: 12px 16px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 14.5px;
+  font-family: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.cv-generator-page .kompetensi-form input[type="text"]:hover {
+  border-color: var(--accent);
+}
+
+.cv-generator-page .kompetensi-form input[type="text"]:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: var(--bg);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.cv-generator-page .kompetensi-form input[type="text"]::placeholder {
+  color: var(--muted);
+}
+
+.cv-confirm {
+  border: 1.5px dashed var(--accent);
+}
+
+.cv-confirm-line {
+  margin: 4px 0;
+  font-size: 13.5px;
+}
+
+.cv-confirm-btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cv-profile-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.cv-profile-form input {
+  padding: 10px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 13.5px;
+  font-family: inherit;
+}
+
+.cv-profile-form input:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: var(--bg);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.cv-profile-form button {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+.dashboard.cv-generator-page {
+  max-width: 720px;
+}
+
+.cv-generator-page section + section {
+  margin-top: 16px;
+}
+
+.cv-saved-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cv-preview {
+  background: #fff;
+}
+
+.cv-header {
+  border-bottom: 2px solid var(--line);
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+
+.cv-header h2 {
+  margin: 0 0 4px;
+}
+
+.cv-contact {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.cv-target {
+  margin: 6px 0 0;
+  font-size: 13px;
+}
+
+.cv-source {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.cv-source a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.cv-section {
+  margin-bottom: 16px;
+}
+
+.cv-section h3 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  margin: 0 0 6px;
+}
+
+.cv-section p,
+.cv-section ul {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.cv-section ul {
+  padding-left: 18px;
+}
+
+.cv-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cv-tag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  font-size: 12px;
+}
+
+/* Preview WYSIWYG -- teks langsung bisa diklik & diedit ditempat, mirip
+   dokumen beneran (bukan form kotak-kotak), skill/pengalaman berupa chip
+   yang bisa dihapus satu-satu pakai tombol ✕ kecil. */
+
+.cv-doc {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.cv-editable {
+  cursor: text;
+  border-radius: 4px;
+  padding: 1px 3px;
+  margin: -1px -3px;
+  transition: background 0.1s ease;
+}
+
+.cv-editable:hover {
+  background: var(--accent-soft);
+}
+
+.cv-editable:focus {
+  outline: 2px solid var(--accent);
+  background: var(--bg);
+}
+
+.cv-editable-empty:before {
+  content: attr(data-placeholder);
+  color: var(--muted);
+  font-style: italic;
+}
+
+.cv-doc-name {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  font-family: inherit;
+}
+
+.cv-doc-contact {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 4px 0 8px;
+  font-family: system-ui, sans-serif;
+}
+
+.cv-doc-contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-right: 10px;
+}
+
+.cv-doc-target {
+  font-size: 13px;
+  margin-bottom: 6px;
+  font-family: system-ui, sans-serif;
+}
+
+.cv-doc-section {
+  margin-top: 16px;
+}
+
+.cv-doc-section h3 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+  margin: 0 0 8px;
+  font-family: system-ui, sans-serif;
+}
+
+.cv-doc-summary {
+  display: block;
+  font-size: 13.5px;
+  line-height: 1.6;
+  min-height: 1.6em;
+}
+
+.cv-doc-exp-item {
+  position: relative;
+  font-size: 13.5px;
+  line-height: 1.6;
+  padding-right: 24px;
+  margin-bottom: 6px;
+}
+
+.cv-exp-title {
+  font-weight: 600;
+}
+
+.cv-inline-remove {
+  border: none;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 11px;
+  padding: 0 2px;
+  line-height: 1;
+}
+
+.cv-inline-remove:hover {
+  color: var(--danger);
+}
+
+.cv-exp-remove {
+  position: absolute;
+  right: 0;
+  top: 2px;
+}
+
+.cv-add-exp-btn {
+  margin-top: 4px;
+  font-size: 12px;
+  padding: 6px 12px;
+}
+
+.cv-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+.cv-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 6px 4px 10px;
+  border-radius: 999px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.cv-chip button {
+  border: none;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 10px;
+  padding: 2px;
+  line-height: 1;
+  border-radius: 50%;
+}
+
+.cv-chip button:hover {
+  color: var(--danger);
+  background: var(--danger-soft);
+}
+
+.cv-chip-add {
+  border: 1px dashed var(--line);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 12px;
+  background: transparent;
+  color: var(--ink);
+  width: 90px;
+}
+
+.cv-chip-add:focus {
+  outline: none;
+  border-color: var(--accent);
+  border-style: solid;
+  width: 140px;
+}
+
+.cv-action-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cv-dirty-hint {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  font-style: italic;
+}

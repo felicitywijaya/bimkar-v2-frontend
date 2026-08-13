@@ -1,0 +1,22 @@
+/* Tool Frame (embed interview-app / kompetensi-app / roleplay via iframe) */
+
+.dashboard.tool-frame-page {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  border-radius: 0;
+}
+
+.dashboard.tool-frame-page h1 {
+  padding: 1.2rem 2rem 0.8rem;
+}
+
+.tool-frame {
+  display: block;
+  width: 100%;
+  height: calc(100vh - 130px); /* sesuaikan kalau tinggi navbar/judul beda */
+  border: none;
+}

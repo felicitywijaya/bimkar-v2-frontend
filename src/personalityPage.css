@@ -1,0 +1,221 @@
+/* Personality Analysis */
+
+.dashboard.personality-page {
+  max-width: none;
+  width: 75%;
+  margin: 2.5rem auto 3rem;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+@media (max-width: 960px) {
+  .dashboard.personality-page {
+    width: 100%;
+    padding: 0 1.5rem;
+  }
+}
+
+.personality-field + .personality-field {
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.personality-identity {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.personality-values-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.personality-value-chip {
+  padding: 7px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: 600 12.5px/1 inherit;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.personality-value-chip:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.personality-value-chip.on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.personality-value-chip:disabled:not(.on) {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.personality-page input[type="text"],
+.personality-page input[type="email"] {
+  flex: 1 1 160px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+
+.personality-select {
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.personality-page textarea {
+  width: 100%;
+  min-height: 130px;
+  resize: vertical;
+  padding: 13px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  font: inherit;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.personality-list-textarea {
+  margin-top: 10px;
+  min-height: 90px !important;
+}
+
+.personality-output-markdown {
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.personality-output-markdown > *:first-child {
+  margin-top: 0;
+}
+
+.personality-output-markdown > *:last-child {
+  margin-bottom: 0;
+}
+
+.personality-output-markdown h1,
+.personality-output-markdown h2,
+.personality-output-markdown h3,
+.personality-output-markdown h4 {
+  margin: 22px 0 10px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.personality-output-markdown h1 {
+  font-size: 20px;
+}
+
+.personality-output-markdown h2 {
+  font-size: 18px;
+}
+
+.personality-output-markdown h3 {
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.personality-output-markdown h4 {
+  font-size: 14px;
+}
+
+.personality-output-markdown p {
+  margin: 10px 0;
+}
+
+.personality-output-markdown ul,
+.personality-output-markdown ol {
+  margin: 10px 0;
+  padding-left: 22px;
+}
+
+.personality-output-markdown li {
+  margin: 4px 0;
+}
+
+.personality-output-markdown li > p {
+  margin: 4px 0;
+}
+
+.personality-output-markdown strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.personality-output-markdown hr {
+  margin: 18px 0;
+  border: none;
+  border-top: 1px solid var(--line);
+}
+
+.personality-output-markdown code {
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: var(--bg);
+  font-size: 12.5px;
+}
+
+.personality-output-markdown blockquote {
+  margin: 10px 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--line);
+  color: var(--muted);
+}
+
+.personality-table-wrap {
+  margin: 14px 0;
+  overflow-x: auto;
+}
+
+.personality-output-markdown table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13.5px;
+}
+
+.personality-output-markdown th,
+.personality-output-markdown td {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.personality-output-markdown th {
+  background: var(--bg);
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.personality-output-markdown tr:nth-child(even) td {
+  background: var(--bg);
+}

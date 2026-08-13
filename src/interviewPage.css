@@ -1,0 +1,153 @@
+/* Interview */
+
+.dashboard.interview-page {
+  max-width: 640px;
+}
+
+.interview-eyebrow {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+
+.interview-field {
+  margin-top: 18px;
+  max-width: none;
+}
+
+.interview-field input[type="text"] {
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+
+.interview-job-status {
+  margin: 7px 2px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.interview-job-status.ok {
+  color: var(--good);
+}
+
+.interview-job-status.error {
+  color: var(--danger);
+}
+
+.interview-start-btn {
+  margin-top: 24px;
+  width: 100%;
+}
+
+.interview-end-btn {
+  margin-top: 12px;
+  width: 100%;
+}
+
+.interview-ended-note {
+  text-align: center;
+  margin-top: 14px;
+}
+
+.interview-msg-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  opacity: 0.75;
+}
+
+.interview-system-note {
+  align-self: center;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  padding: 6px 0;
+}
+
+/* ── Duplikat base chat/timer style dari RoleplayPage.css -- biar
+   InterviewPage.css berdiri sendiri, gak gantung ke file CSS lain. ── */
+
+.roleplay-test-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.roleplay-timer {
+  font: 700 14px ui-monospace, SFMono-Regular, Menlo, monospace;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.roleplay-timer.low {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.roleplay-chat-window {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 420px;
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+}
+
+.roleplay-msg {
+  max-width: 80%;
+  padding: 9px 13px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.roleplay-msg.user {
+  align-self: flex-end;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.roleplay-msg.assistant {
+  align-self: flex-start;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.roleplay-chat-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.roleplay-chat-form input {
+  flex: 1;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+
+.kompetensi-error {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--danger);
+}

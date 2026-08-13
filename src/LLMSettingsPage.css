@@ -1,0 +1,85 @@
+/* LLM Settings */
+
+.dashboard.llm-settings-page {
+  max-width: 640px;
+}
+
+.llm-provider-modes {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.llm-settings-form {
+  gap: 14px;
+}
+
+.llm-field-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.llm-field-label input {
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+
+.llm-fixed-model {
+  padding: 9px 11px;
+  border: 1px dashed var(--line);
+  border-radius: 9px;
+  background: var(--panel);
+  color: var(--muted);
+  font: 600 13.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.llm-optional {
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.llm-field-label input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.llm-key-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.llm-key-row input {
+  flex: 1;
+}
+
+.llm-key-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kompetensi-error {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--danger);
+}
+
+.kompetensi-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13.5px;
+  color: var(--ink);
+  line-height: 1.6;
+}
